@@ -45,7 +45,7 @@ An interview proposed for Dec 18 overlaps another company's take-home assignment
 | [Doyu Lim](https://github.com/DoyuIm) | PM · main agent and executor |
 | [Hoseong Na](https://github.com/BBuSang) | Data · sessions and UI |
 | [Mingi Jeon](https://github.com/SoleMin) | Subagents and decision rules |
-| [Seonju Lee](https://github.com/addiescode-sj) | Product planning · UX · agent evaluation and improvement |
+| [Sunjoo Lee](https://github.com/addiescode-sj) | Product planning · UX · agent evaluation and improvement |
 
 ## Links
 
