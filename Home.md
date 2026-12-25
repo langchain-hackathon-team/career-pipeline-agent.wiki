@@ -25,6 +25,17 @@ An interview proposed for Dec 18 overlaps another company's take-home assignment
 | Final evaluation (round 3) | **63/66**, all 8 target metrics met, decision accuracy **17/17**, unnecessary notifications **0** |
 | Long-running cost | Main-agent input per call **−35%**, 30-day total tokens **−24%**, no growth over time |
 
+## Extra feature: résumé writing
+
+Pick a job posting, and PassPort finds the keywords and experience in your résumé that match it, then helps you tailor the introduction and experience lines.
+
+- **Suggestions come from your résumé:** each keyword shows the résumé line it came from, and the download is blocked if the numbers in a line you edited differ from the original.
+- **Four styles:** keep the original tone, results-focused, concise, or tech-focused.
+- **You choose line by line:** keep the original, accept the suggestion, or edit it yourself. Real agent mode also offers an AI rewrite (API costs apply).
+- **Download:** a one-line introduction, an experience draft and a change report in one ZIP file. Your original résumé and submission drafts stay unchanged.
+
+Click **이력서 작성** (Write résumé) on the landing screen to try it with a fictional résumé, no API key needed.
+
 ## Wiki pages
 
 | Page | What's inside |
@@ -53,4 +64,4 @@ An interview proposed for Dec 18 overlaps another company's take-home assignment
 - [LangChain Deep Agents docs](https://docs.langchain.com/oss/python/deepagents/overview)
 - [Competition page](https://aifactory.space/ko/competitions/9326)
 
-> Writing per-posting résumés is out of scope for this submission and its evaluation.
+> Résumé writing is an extra feature you can try in the app. It is out of scope for this submission and its evaluation.
